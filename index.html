@@ -1,16 +1,4 @@
-extend: {
-                    colors: {
-                        navy: {
-                            DEFAULT: '#002D5C',
-                            dark: '#001E3F',
-                            light: '#0A427A',
-                        },
-                        crimson: {
-                            DEFAULT: '#C8102E',
-                            dark: '#A30C24',
-                            light: '#FDE8EB',
-                        },
-                        medblue: {<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -36,6 +24,19 @@ extend: {
     <script>
         tailwind.config = {
             theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#002D5C',
+                            dark: '#001E3F',
+                            light: '#0A427A',
+                        },
+                        crimson: {
+                            DEFAULT: '#C8102E',
+                            dark: '#A30C24',
+                            light: '#FDE8EB',
+                        },
+                        medblue: {
                             DEFAULT: '#0072CE',
                             light: '#E6F2FC',
                         },
@@ -710,7 +711,7 @@ extend: {
         </div>
     </div>
 
-    <!-- ==================== MODAL 1: RSVP FOR DEC 10TH / MEETINGS (NETLIFY FORMS ENABLED) ==================== -->
+    <!-- ==================== MODAL 1: RSVP FOR DEC 10TH / MEETINGS ==================== -->
     <div id="rsvpModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rsvpModalTitle">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl modal-panel relative">
             <button type="button" onclick="closeModal('rsvpModal')" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-600 rounded-lg cursor-pointer" aria-label="Close modal">
@@ -761,7 +762,7 @@ extend: {
         </div>
     </div>
 
-    <!-- ==================== MODAL 2: JOIN MTSE (FREE MEMBERSHIP — NETLIFY FORMS ENABLED) ==================== -->
+    <!-- ==================== MODAL 2: JOIN MTSE (FREE MEMBERSHIP) ==================== -->
     <div id="joinModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl modal-panel relative">
             <button type="button" onclick="closeModal('joinModal')" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-600 rounded-lg cursor-pointer" aria-label="Close modal">
@@ -1052,7 +1053,7 @@ extend: {
         }
 
         /* =====================================================================
-           2B. NETLIFY FORMS SUBMISSION HANDLERS
+           2B. FORM SUBMISSION HANDLERS
            ===================================================================== */
         async function submitToNetlify(formEl) {
             const formData = new FormData(formEl);
