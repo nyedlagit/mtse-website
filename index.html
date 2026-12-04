@@ -156,6 +156,7 @@
                     <a href="#resources" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Resources</a>
                     <a href="#board" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Board</a>
                     <a href="#membership" class="text-sm font-semibold text-crimson hover:text-crimson-dark transition-colors">Free Membership</a>
+                    <a href="#sponsors" class="text-sm font-semibold text-slate-700 hover:text-navy transition-colors">Sponsors</a>
 
                     <a
                         href="https://forms.gle/WXuinNK9UQyySp9C8"
@@ -196,6 +197,7 @@
             <a href="#resources" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Resources</a>
             <a href="#board" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Board of Directors</a>
             <a href="#membership" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-crimson hover:bg-slatebg">Free Membership</a>
+            <a href="#sponsors" onclick="toggleMobileMenu(false)" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Sponsorship Levels</a>
             <div class="pt-2">
                 <a
                     href="https://forms.gle/WXuinNK9UQyySp9C8"
@@ -567,7 +569,7 @@
                             NY
                         </div>
                         <h3 data-editable="board-1-name" class="font-display font-bold text-xl text-navy mt-5">Neeraja Yedlapati, M.D.</h3>
-                        <p data-editable="board-1-role" class="text-xs font-bold uppercase tracking-wider text-crimson mt-1.5">President</p>
+                        <p data-editable="board-1-role" class="text-xs font-bold uppercase tracking-wider text-crimson mt-1.5">Founder and President</p>
                         <p data-editable="board-1-bio" class="text-sm text-slate-600 mt-2">Cardiologist &bull; Advanced Cardiovascular Imaging</p>
                     </div>
 
@@ -634,6 +636,140 @@
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 7. SPONSORSHIP LEVELS SECTION ==================== -->
+        <section id="sponsors" class="py-20 bg-white border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="text-xs font-bold uppercase tracking-widest text-medblue">Industry Partnerships</span>
+                    <h2 data-editable="sponsors-heading" class="font-display text-3xl sm:text-4xl font-extrabold text-navy mt-2">
+                        Levels of Sponsorship
+                    </h2>
+                    <p data-editable="sponsors-sub" class="text-slate-600 mt-3">
+                        Support affordable, guideline-based cardiovascular ultrasound education across Memphis and Tennessee while connecting directly with Mid-South cardiologists, echo lab leaders, and sonographers.
+                    </p>
+                </div>
+
+                <!-- 3 Sponsorship Tiers (Stacked Top to Bottom) -->
+                <div class="flex flex-col gap-8 max-w-3xl mx-auto">
+                    <!-- Tier 1: Silver -->
+                    <div class="bg-slatebg rounded-2xl p-7 sm:p-8 border border-slate-200 shadow-card hover:shadow-card-hover transition-all flex flex-col">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                            <span data-editable="sponsor-1-label" class="text-xs font-bold uppercase tracking-wider text-slate-500">Silver Exhibitor</span>
+                            <div class="flex items-baseline gap-1">
+                                <span data-editable="sponsor-1-price" class="font-display text-3xl sm:text-4xl font-extrabold text-navy">$1,500</span>
+                                <span data-editable="sponsor-1-period" class="text-sm text-slate-500">/ meeting</span>
+                            </div>
+                        </div>
+                        <p data-editable="sponsor-1-desc" class="text-sm text-slate-600 mt-3">Ideal for regional representatives seeking direct visibility with Mid-South echo attendees.</p>
+                        <ul class="mt-6 space-y-3 text-sm text-slate-700 flex-1">
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-1-b1">Dedicated exhibit table during registration &amp; networking</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-1-b3">1 representative dinner pass included</span>
+                            </li>
+                        </ul>
+                        <button
+                            type="button"
+                            onclick="openSponsorModal('Silver Exhibitor ($1,500 / meeting)')"
+                            class="mt-7 w-full sm:w-auto sm:self-start py-2.5 px-6 rounded-xl border-2 border-navy text-navy hover:bg-navy hover:text-white font-semibold text-sm transition-colors cursor-pointer"
+                        >
+                            Inquire About Silver
+                        </button>
+                    </div>
+
+                    <!-- Tier 2: Gold -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-8 border border-slate-200 shadow-card hover:shadow-card-hover transition-all flex flex-col">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                            <span data-editable="sponsor-2-label" class="text-xs font-bold uppercase tracking-wider text-medblue">Gold Meeting Sponsor</span>
+                            <div class="flex items-baseline gap-1">
+                                <span data-editable="sponsor-2-price" class="font-display text-3xl sm:text-4xl font-extrabold text-navy">$2,500</span>
+                                <span data-editable="sponsor-2-period" class="text-sm text-slate-500">/ meeting</span>
+                            </div>
+                        </div>
+                        <p data-editable="sponsor-2-desc" class="text-sm text-slate-600 mt-3">High-impact educational partnership with premier visibility across our symposium.</p>
+                        <ul class="mt-6 space-y-3 text-sm text-slate-700 flex-1">
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-2-b1"><strong>QR code for educational materials</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-2-b2">Prime exhibit table placement in main networking area</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-2-b3">Prominent logo recognition on slides</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-medblue shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-2-b4">2 representative dinner passes included</span>
+                            </li>
+                        </ul>
+                        <button
+                            type="button"
+                            onclick="openSponsorModal('Gold Meeting Sponsor ($2,500 / meeting)')"
+                            class="mt-7 w-full sm:w-auto sm:self-start py-2.5 px-6 rounded-xl bg-navy hover:bg-navy-light text-white font-semibold text-sm shadow-sm transition-colors cursor-pointer"
+                        >
+                            Inquire About Gold
+                        </button>
+                    </div>
+
+                    <!-- Tier 3: Platinum / Anchor (Top Highlighted Tier) -->
+                    <div class="bg-gradient-to-br from-navy-dark via-navy to-navy-light text-white rounded-2xl p-8 sm:p-9 border-2 border-crimson shadow-2xl ring-4 ring-crimson/15 transition-all flex flex-col relative">
+                        <div class="absolute -top-3.5 left-6 bg-crimson text-white text-[11px] font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
+                            Premier Package
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pt-1">
+                            <span data-editable="sponsor-3-label" class="text-xs font-bold uppercase tracking-wider text-sky-300">Platinum / Anchor Sponsor</span>
+                            <div class="flex items-baseline gap-1">
+                                <span data-editable="sponsor-3-price" class="font-display text-4xl sm:text-5xl font-extrabold text-white">$4,000</span>
+                                <span data-editable="sponsor-3-period" class="text-sm text-sky-200">/ annual</span>
+                            </div>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-sm sm:text-base text-slate-100 flex-1">
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-crimson shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-3-b1"><strong>Pre- and post-lecture technology highlight</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-sky-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-3-b2">Table placement in the main networking area</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-sky-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-3-b3">Prominent logo recognition on slides and signage</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-sky-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
+                                <span data-editable="sponsor-3-b4">2 representative passes</span>
+                            </li>
+                        </ul>
+                        <button
+                            type="button"
+                            onclick="openSponsorModal('Platinum / Anchor Sponsor ($4,000 / annual)')"
+                            class="mt-8 w-full sm:w-auto sm:self-start py-3.5 px-7 rounded-xl bg-crimson hover:bg-crimson-dark text-white font-semibold text-sm shadow-lg shadow-crimson/25 transition-all hover:-translate-y-0.5 cursor-pointer"
+                        >
+                            Inquire About Platinum
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-10 text-center">
+                    <button
+                        type="button"
+                        onclick="openSponsorModal('General Sponsorship Prospectus & W-9')"
+                        class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy hover:bg-navy-light text-white font-semibold text-sm shadow-sm transition-colors cursor-pointer"
+                    >
+                        Request Sponsor Prospectus &amp; 501(c)(3) W-9
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                    </button>
                 </div>
             </div>
         </section>
@@ -843,6 +979,46 @@
         </div>
     </div>
 
+    <!-- ==================== MODAL 5: SPONSORSHIP INQUIRY ==================== -->
+    <div id="sponsorModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sponsorModalTitle">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl modal-panel relative">
+            <button type="button" onclick="closeModal('sponsorModal')" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-600 rounded-lg cursor-pointer" aria-label="Close modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-medblue">Industry Partnerships</span>
+            <h3 id="sponsorModalTitle" class="font-display text-2xl font-bold text-navy mt-1">Sponsorship Inquiry</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Thank you for supporting the Memphis / Tennessee Society of Echocardiography, Inc. (501(c)(3) nonprofit).
+            </p>
+            <div class="mt-4 p-3.5 rounded-xl bg-slatebg border border-slate-200">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Selected Level</p>
+                <p id="selectedSponsorTier" class="font-display font-bold text-navy text-base mt-0.5">Gold Meeting Sponsor ($2,500 / meeting)</p>
+            </div>
+            <p class="text-xs text-slate-500 mt-4 leading-relaxed">
+                Submit your company name and selected tier through our official MTSE registration &amp; inquiry form, and our Board of Directors will follow up promptly with our Sponsor Prospectus and W-9.
+            </p>
+            <div class="mt-5 space-y-2.5">
+                <a
+                    href="https://forms.gle/WXuinNK9UQyySp9C8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="closeModal('sponsorModal')"
+                    class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-crimson hover:bg-crimson-dark text-white font-semibold text-sm shadow-sm transition-colors cursor-pointer"
+                >
+                    Submit Sponsorship Inquiry
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                </a>
+                <button
+                    type="button"
+                    onclick="copySponsorInquiry()"
+                    class="w-full py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 hover:bg-slatebg font-semibold text-xs transition-colors cursor-pointer"
+                >
+                    Copy Tier Note to Paste in Form
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
     <div id="toastContainer" class="fixed bottom-20 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
@@ -950,6 +1126,32 @@
             modal.classList.add('hidden');
             modal.classList.remove('flex');
             document.body.style.overflow = '';
+        }
+
+        function openSponsorModal(tierName) {
+            const tierEl = document.getElementById('selectedSponsorTier');
+            if (tierEl) tierEl.textContent = tierName;
+            openModal('sponsorModal');
+        }
+
+        function copySponsorInquiry() {
+            const tierEl = document.getElementById('selectedSponsorTier');
+            const tierText = tierEl ? tierEl.textContent : 'MTSE Sponsorship';
+            const note = 'Sponsorship Inquiry — Interested in: ' + tierText + '. Please send the MTSE Sponsor Prospectus and 501(c)(3) W-9.';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = note;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'absolute';
+            tempInput.style.left = '-9999px';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Sponsorship note copied! Paste it into the comments box on the form.');
+            } catch (e) {
+                showToast('Please mention "' + tierText + '" in the form.');
+            }
+            document.body.removeChild(tempInput);
         }
 
         /* =====================================================================
